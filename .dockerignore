@@ -1,0 +1,16 @@
+node_modules
+dist
+.git
+.vscode
+*.log
+.env
+.env.local
+data
+dist/renderer
+src/renderer
+src/electron
+src/preload
+webpack.*
+electron-builder-config.js
+forge.config.ts
+
