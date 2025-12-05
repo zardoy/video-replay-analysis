@@ -26,4 +26,3 @@ ENV NODE_ENV=production
 
 # Start server
 CMD ["node", "dist/server/index.js"]
-
